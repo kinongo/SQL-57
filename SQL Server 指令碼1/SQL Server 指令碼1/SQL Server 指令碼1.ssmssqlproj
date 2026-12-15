@@ -1,0 +1,129 @@
+<?xml version="1.0"?>
+<SqlWorkbenchSqlProject xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Name="SQL Server 指令碼1">
+  <Items>
+    <LogicalFolder Name="連線" Type="2" Sorted="true">
+      <Items />
+    </LogicalFolder>
+    <LogicalFolder Name="查詢" Type="0" Sorted="true">
+      <Items>
+        <FileNode Name="01Select.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>01Select.sql</FullPath>
+        </FileNode>
+        <FileNode Name="02Select.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>02Select.sql</FullPath>
+        </FileNode>
+        <FileNode Name="03Select.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>03Select.sql</FullPath>
+        </FileNode>
+        <FileNode Name="04Select.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>04Select.sql</FullPath>
+        </FileNode>
+        <FileNode Name="05Select.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>05Select.sql</FullPath>
+        </FileNode>
+        <FileNode Name="06Select.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>06Select.sql</FullPath>
+        </FileNode>
+        <FileNode Name="07Select.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>07Select.sql</FullPath>
+        </FileNode>
+        <FileNode Name="08Select.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>08Select.sql</FullPath>
+        </FileNode>
+        <FileNode Name="09Practice.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>09Practice.sql</FullPath>
+        </FileNode>
+        <FileNode Name="10Select_Join.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>10Select_Join.sql</FullPath>
+        </FileNode>
+        <FileNode Name="11Select_Join.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>11Select_Join.sql</FullPath>
+        </FileNode>
+        <FileNode Name="12Select_Join_outer.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>12Select_Join_outer.sql</FullPath>
+        </FileNode>
+        <FileNode Name="13SetOperations.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>13SetOperations.sql</FullPath>
+        </FileNode>
+        <FileNode Name="14DataType.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>14DataType.sql</FullPath>
+        </FileNode>
+        <FileNode Name="15SubQuery.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>15SubQuery.sql</FullPath>
+        </FileNode>
+        <FileNode Name="16Practice.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>16Practice.sql</FullPath>
+        </FileNode>
+        <FileNode Name="17Insert.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>17Insert.sql</FullPath>
+        </FileNode>
+        <FileNode Name="18Update.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>18Update.sql</FullPath>
+        </FileNode>
+        <FileNode Name="19Delete.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>19Delete.sql</FullPath>
+        </FileNode>
+      </Items>
+    </LogicalFolder>
+    <LogicalFolder Name="其他" Type="3" Sorted="true">
+      <Items />
+    </LogicalFolder>
+  </Items>
+</SqlWorkbenchSqlProject>
