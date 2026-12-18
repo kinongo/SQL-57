@@ -1,7 +1,16 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\SQL-57\\SQL Server \u6307\u4EE4\u78BC1\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{13C28476-B8AA-E3C2-403A-069FBA064872}|SQL Server \u6307\u4EE4\u78BC1\\SQL Server \u6307\u4EE4\u78BC1.ssmssqlproj|C:\\Users\\user\\source\\repos\\SQL-57\\SQL Server \u6307\u4EE4\u78BC1\\SQL Server \u6307\u4EE4\u78BC1\\22AlterTable.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}",
+      "RelativeMoniker": "D:0:0:{13C28476-B8AA-E3C2-403A-069FBA064872}|SQL Server \u6307\u4EE4\u78BC1\\SQL Server \u6307\u4EE4\u78BC1.ssmssqlproj|solutionrelative:SQL Server \u6307\u4EE4\u78BC1\\22AlterTable.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{13C28476-B8AA-E3C2-403A-069FBA064872}|SQL Server \u6307\u4EE4\u78BC1\\SQL Server \u6307\u4EE4\u78BC1.ssmssqlproj|C:\\Users\\user\\source\\repos\\SQL-57\\SQL Server \u6307\u4EE4\u78BC1\\SQL Server \u6307\u4EE4\u78BC1\\23Drop.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}",
+      "RelativeMoniker": "D:0:0:{13C28476-B8AA-E3C2-403A-069FBA064872}|SQL Server \u6307\u4EE4\u78BC1\\SQL Server \u6307\u4EE4\u78BC1.ssmssqlproj|solutionrelative:SQL Server \u6307\u4EE4\u78BC1\\23Drop.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,11 +18,37 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3eb44d79-dda1-4580-b810-0808975173e4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "22AlterTable.sql - C501A10.master (abc (57))",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\SQL-57\\SQL Server \u6307\u4EE4\u78BC1\\SQL Server \u6307\u4EE4\u78BC1\\22AlterTable.sql",
+              "RelativeDocumentMoniker": "SQL Server \u6307\u4EE4\u78BC1\\22AlterTable.sql",
+              "ToolTip": "22AlterTable.sql - C501A10.master (abc (57))",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-12-18T02:36:39.727Z",
+              "EditorCaption": " - C501A10.master (abc (57))",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "23Drop.sql - C501A10.master (abc (52))",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\SQL-57\\SQL Server \u6307\u4EE4\u78BC1\\SQL Server \u6307\u4EE4\u78BC1\\23Drop.sql",
+              "RelativeDocumentMoniker": "SQL Server \u6307\u4EE4\u78BC1\\23Drop.sql",
+              "ToolTip": "23Drop.sql - C501A10.master (abc (52))",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-12-18T02:36:26.916Z",
+              "EditorCaption": " - C501A10.master (abc (52))",
+              "OwnerCaption": "%2"
             }
           ]
         }

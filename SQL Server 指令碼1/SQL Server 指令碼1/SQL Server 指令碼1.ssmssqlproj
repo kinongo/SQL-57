@@ -2,7 +2,22 @@
 <SqlWorkbenchSqlProject xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Name="SQL Server 指令碼1">
   <Items>
     <LogicalFolder Name="連線" Type="2" Sorted="true">
-      <Items />
+      <Items>
+        <ConnectionNode Name="C501A10:abc">
+          <Created>2026-12-15T14:11:02.1091871+08:00</Created>
+          <Type>SQL</Type>
+          <Server>C501A10</Server>
+          <UserName>abc</UserName>
+          <Authentication>SQL</Authentication>
+          <InitialDB />
+          <LoginTimeout>15</LoginTimeout>
+          <TrustServerCertificate>True</TrustServerCertificate>
+          <EncryptionOption>True</EncryptionOption>
+          <ExecutionTimeout>0</ExecutionTimeout>
+          <ConnectionProtocol>NotSpecified</ConnectionProtocol>
+          <ApplicationName>Microsoft SQL Server Management Studio - 查詢</ApplicationName>
+        </ConnectionNode>
+      </Items>
     </LogicalFolder>
     <LogicalFolder Name="查詢" Type="0" Sorted="true">
       <Items>
@@ -119,6 +134,30 @@
           <AssociatedConnSrvName />
           <AssociatedConnUserName />
           <FullPath>19Delete.sql</FullPath>
+        </FileNode>
+        <FileNode Name="20CreateDB.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:C501A10:False:abc</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>C501A10</AssociatedConnSrvName>
+          <AssociatedConnUserName>abc</AssociatedConnUserName>
+          <FullPath>20CreateDB.sql</FullPath>
+        </FileNode>
+        <FileNode Name="21CreateTable.sql">
+          <AssociatedConnectionMoniker />
+          <AssociatedConnSrvName />
+          <AssociatedConnUserName />
+          <FullPath>21CreateTable.sql</FullPath>
+        </FileNode>
+        <FileNode Name="22AlterTable.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:C501A10:False:abc</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>C501A10</AssociatedConnSrvName>
+          <AssociatedConnUserName>abc</AssociatedConnUserName>
+          <FullPath>22AlterTable.sql</FullPath>
+        </FileNode>
+        <FileNode Name="23Drop.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:C501A10:False:abc</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>C501A10</AssociatedConnSrvName>
+          <AssociatedConnUserName>abc</AssociatedConnUserName>
+          <FullPath>23Drop.sql</FullPath>
         </FileNode>
       </Items>
     </LogicalFolder>
